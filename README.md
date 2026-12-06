@@ -1,5 +1,15 @@
 # The Interlocutor Effect
 
+## Reproduce Table III offline
+
+From the repository root, run:
+
+```bash
+python3 reproduce_table.py --check
+```
+
+Python 3.9+ only; no API key or network request. This recalculates the 16 published per-model rates from saved leakage labels across 3,464 records and 222 scenarios. It does not rerun the models or the detector. See [the reproduction guide](REPRODUCE.md) for what the check verifies.
+
 Companion experiments for **The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans**, by Faouzi El Yagoubi, Godwin Badu-Marfo, and Ranwa Al Mallah.
 
 Published in the **2026 IEEE European Symposium on Security and Privacy Workshops (EuroS&PW)** (IWPE 2026).
